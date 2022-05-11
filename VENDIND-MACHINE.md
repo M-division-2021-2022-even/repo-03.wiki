@@ -25,6 +25,8 @@ Arduino Board
 
 https://howtomechatronics.com/projects/diy-vending-machine-arduino-based-mechatronics-project/
 
+https://www.youtube.com/watch?v=BHQBsswUeT0
+
 
 
 
