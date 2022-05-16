@@ -27,6 +27,7 @@ Quick access to napkins or pads at any time of the day to meet women’s menstru
  |19|Automatic or manual|Automatic|Objective|
  |20|How many sanitary napkins dispense in a minute|One|Objective|
  |21|Materials used|Less toxic|Objective|
+ |22|
 
 
 ## 1.2 Basic survey and requirements
@@ -51,7 +52,7 @@ Quick access to napkins or pads at any time of the day to meet women’s menstru
 |4.|Machine should be user friendly|
 |5.|Cost of the machine should be less|
 
-#Problem definition version 1.1:
+### Problem definition version 1.1:
 Design an automatic sanitary napkin vending machine, which can do an accurate and hygienic napkin dispensing process. It should be lightweight and user-friendly.
 
  ## Identify constraints
