@@ -27,7 +27,7 @@ Quick access to napkins or pads at any time of the day to meet women’s menstru
  |19|Automatic or manual|Automatic|Objective|
  |20|How many sanitary napkins dispense in a minute|One|Objective|
  |21|Materials used|Less toxic|Objective|
- |22|
+ |22|How long will the machine work|6 hours|constraint|
 
 
 ## 1.2 Basic survey and requirements
