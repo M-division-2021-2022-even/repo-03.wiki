@@ -13,8 +13,8 @@ Quick access to napkins or pads at any time of the day to meet women’s menstru
  |04|For commercial purpose or personal use|Commercial|Objective|
  |05|Buddget|Low cost|Objective|
  |06|Pack or single|Single|Constraint|
- |07|Brand |Stayfree and soffy |Constraint|
- |08|Common or ultra?|Common|Constraint|
+ |07|Brand |Stayfree |Constraint|
+ |08|Size?|Small|Constraint|
  |09|Alert to reload at 5 napkins|Notification to the conserned person|Function|
  |10|Display the prices ?|Display the price|Function|
  |11|Return the change or make full payment|Make full payment|Function|
@@ -55,7 +55,7 @@ Quick access to napkins or pads at any time of the day to meet women’s menstru
 ### Problem definition version 1.1:
 Design an automatic sanitary napkin vending machine, which can do an accurate and hygienic napkin dispensing process. It should be lightweight and user-friendly.
 
- ## Identify constraints
+ ## 1.4 Identify constraints
 
        Table 4:Identified constraints
 |S NO.|Constraints|
@@ -67,6 +67,27 @@ Design an automatic sanitary napkin vending machine, which can do an accurate an
 |5.|Machine should accept both coin and UPI scanning|
 |6.|Attached to wall with nut and bolt|
 |7.|The machine should work for 6 hours|
+
+### Problem definition version 1.2:
+ Design an automatic sanitary napkin vending machine, which can do an accurate and hygienic napkin dispensing process. It should be lightweight and user-friendly. The machine should not exceed the size of 1x1x1 cubic ft., one should be able to dispense at least 1 pad at a time within a minute. The machine should accept both coin and UPI scanning. It should be attached to a wall and work continuously for at least 6 hours. 
+## 1.5 Establish functions
+
+       Table 5: Identified functions
+|S NO.|Functions|
+|-----|---------|
+|1.|Dispense the sanitary napkins|
+|2.|Notify when only 5 napkins are left|
+|3.|Display the no of napkins in the machine|
+|4.|Display if no input exceeds the napkins left in the machine|
+|5.|The machine should be waterproof|
+|6.|Display thank you message after dispensing the pad|
+
+### Problem definition version 1.3:
+
+Design an automatic sanitary napkin vending machine, which can do an accurate and hygienic napkin dispensing process. It should be lightweight and user-friendly. The machine should not exceed the size of 1x1x1 cubic ft., one should be able to dispense at least 1 pad at a time within a minute. The machine should accept both coin and UPI scanning. It should be attached to a wall and work continuously for at least 6 hours. The machine should indicate to the user after dispensing process is completed and notify if not available. The machine should be waterproof. Alert the concerned person if only 5 napkins are left in the machine.
+
+
+
 
 
 
