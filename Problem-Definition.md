@@ -48,7 +48,26 @@ Quick access to napkins or pads at any time of the day to meet women’s menstru
 |1.|Machine should be automatic|
 |2.|Machine should be light weight|
 |3.|Machine should be hygienic and less toxic|
-|4.|
+|4.|Machine should be user friendly|
+|5.|Cost of the machine should be less|
+
+#Problem definition version 1.1:
+Design an automatic sanitary napkin vending machine, which can do an accurate and hygienic napkin dispensing process. It should be lightweight and user-friendly.
+
+ ## Identify constraints
+
+       Table 4:Identified constraints
+|S NO.|Constraints|
+|-----|-----------|
+|1.|Machine should be less weighted|
+|2.|Dimensions 1x1x1 cubic ft.|
+|3.|Machine should dispense 1 pad per minute|
+|4.|Machine should dispense 1 pad at a time|
+|5.|Machine should accept both coin and UPI scanning|
+|6.|Attached to wall with nut and bolt|
+|7.|The machine should work for 6 hours|
+
+
 
 
 
