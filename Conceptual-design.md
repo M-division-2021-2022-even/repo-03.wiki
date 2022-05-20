@@ -3,6 +3,6 @@
 |-----|-------------|-------|-------|-------|
 |01|Displaying the Availability|LCD Display ![display-26-lcd-1602-compatible-arduino](https://user-images.githubusercontent.com/96861418/169484397-7840d9ad-5cf8-46cc-bda2-f663372fdc35.jpg)|LED Indicator![finalest final](https://user-images.githubusercontent.com/96861418/169487532-5ff04b36-8c98-4675-80b0-5e027f69bcb0.jpg)|By sound![maxresdefault](https://user-images.githubusercontent.com/96861418/169488814-9a662aba-0f72-4ee7-988b-912b0d3a6c6e.jpg)|
 |02|accept The input|Touch screen panel ![15589239278621](https://user-images.githubusercontent.com/96861418/169489528-1a406cee-0b6e-4499-99f7-9efa9550b78c.jpg)|Dial pad touch ![final ](https://user-images.githubusercontent.com/96861418/169491567-446d665e-0bc8-47c3-8575-a2ec92141603.jpg)|Voice module ![OIP](https://user-images.githubusercontent.com/96861418/169492219-2f4d076a-0fb6-4076-9cf4-11f5a7232757.jpeg)|
-|03|Dispensing the napkins|Conveyor Belt ![kajbdkjabdvawvdbajbdkajbskjwasb](https://user-images.githubusercontent.com/96861418/169493205-243e263a-0da5-4871-8fd4-3af9b03a8663.jpeg)| 
+|03|Dispensing the napkins | Conveyor Belt ![kajbdkjabdvawvdbajbdkajbskjwasb](https://user-images.githubusercontent.com/96861418/169493205-243e263a-0da5-4871-8fd4-3af9b03a8663.jpeg)| 
 
 
