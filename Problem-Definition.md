@@ -83,7 +83,7 @@ Design an automatic sanitary napkin vending machine to perform an accurate and h
 
 ### Problem definition version 1.3:
 
-Design an automatic sanitary napkin vending machine to perform an accurate and hygienic napkin dispensing process to meet the needs of women during their periods in public washrooms(bus stands, airports, railway stations, and schools). It should be lightweight and user-friendly. The machine should not exceed the size of 2x2x2 cubic ft., one should be able to dispense at least 1 pad at a time within a minute of two brands Stayfree and Sofy. The machine should accept the coin i.e. 5 rupees coin. It should be attached to a wall and work continuously for at least 6 hours. The machine should indicate to the user after the dispensing process is completed and notify if unavailable. The machine should be waterproof. Alert the concerned person if only 5 napkins are left in the machine.
+Design an automatic sanitary napkin vending machine to perform an accurate and hygienic napkin dispensing machine in public washrooms(bus stands, airports, railway stations, and schools). It should be lightweight and user-friendly. The machine should not exceed the size of 2x2x2 cubic ft., one should be able to dispense at least 1 pad at a time within a minute of two brands Stayfree and Sofy. The maximum storage capacity of the machine is 20-30 pads. The machine should accept the coin i.e. 5 rupees coin. It should be attached to a wall and work continuously for at least 6 hours. The machine should indicate to the user after the dispensing process is completed and notify if unavailable. The machine should be waterproof. Alert the concerned person if only 5 napkins are left in the machine.
 
 
 
