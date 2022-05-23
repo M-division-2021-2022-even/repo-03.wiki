@@ -52,7 +52,7 @@ Quick access to napkins or pads at any time of the day to meet women’s menstru
 |5.|Cost of the machine should be less|
 
 ### Problem definition version 1.1:
-Design an automatic sanitary napkin vending machine, which can do an accurate and hygienic napkin dispensing process. It should be lightweight and user-friendly.
+Design an automatic sanitary napkin vending machine to perform an accurate and hygienic napkin dispensing process. It should be lightweight and user-friendly.
 
  ## 1.4 Identify constraints
 
@@ -68,7 +68,7 @@ Design an automatic sanitary napkin vending machine, which can do an accurate an
 |7.|The machine should work for 6 hours|
 
 ### Problem definition version 1.2:
- Design an automatic sanitary napkin vending machine, which can do an accurate and hygienic napkin dispensing process. It should be lightweight and user-friendly. The machine should not exceed the size of 2x2x2 cubic ft., one should be able to dispense at least 1 pad at a time within a minute. The machine should accept the coin. It should be attached to a wall and work continuously for at least 6 hours. 
+ Design an automatic sanitary napkin vending machine to perform an accurate and hygienic napkin dispensing process. It should be lightweight and user-friendly. The machine should not exceed the size of 2x2x2 cubic ft., one should be able to dispense at least 1 pad at a time within a minute. The machine should accept the coin. It should be attached to a wall and work continuously for at least 6 hours. 
 ## 1.5 Establish functions
 
        Table 5: Identified functions
@@ -83,7 +83,7 @@ Design an automatic sanitary napkin vending machine, which can do an accurate an
 
 ### Problem definition version 1.3:
 
-Design an automatic sanitary napkin vending machine to perform an accurate and hygienic napkin dispensing process. It should be lightweight and user-friendly. The machine should not exceed the size of 2x2x2 cubic ft., one should be able to dispense at least 1 pad at a time within a minute of two brands Stayfree and Sofy. The machine should accept the coin i.e. 5 rupees coin. It should be attached to a wall and work continuously for at least 6 hours. The machine should indicate to the user after the dispensing process is completed and notify if unavailable. The machine should be waterproof. Alert the concerned person if only 5 napkins are left in the machine.
+Design an automatic sanitary napkin vending machine to perform an accurate and hygienic napkin dispensing process to meet the needs of women during their periods in public washrooms(bus stands, airports, railway stations, and schools). It should be lightweight and user-friendly. The machine should not exceed the size of 2x2x2 cubic ft., one should be able to dispense at least 1 pad at a time within a minute of two brands Stayfree and Sofy. The machine should accept the coin i.e. 5 rupees coin. It should be attached to a wall and work continuously for at least 6 hours. The machine should indicate to the user after the dispensing process is completed and notify if unavailable. The machine should be waterproof. Alert the concerned person if only 5 napkins are left in the machine.
 
 
 
