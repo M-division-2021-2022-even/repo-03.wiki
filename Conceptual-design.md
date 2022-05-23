@@ -1,5 +1,6 @@
-## Identified functions
-|SNO.|Function|
+# 3.Conceptual Design and Product Architecture
+## 3.1 Establishing functions
+|SNO.| Sub-function|
 |----|--------|
 |1.|Provide provision to receive a coin|
 |2.|Accept the coin|
@@ -9,9 +10,9 @@
 |6.|check the availibility |
 |7.|if not available(display message , return coin)|
 |8.|Dispense the napkin|
-## Function Tree
+## 3.2 Function Tree
 ![Screenshot (5)](https://user-images.githubusercontent.com/96861418/169744942-873d3193-0551-4bcb-b47c-c4af51aa4420.png)
-## Morphological Chart
+## 3.3 Establishing Means - Morphological Chart
 |Sl No|Sub functions|Means-1|Means-2|Means-3|
 |-----|-------------|-------|-------|-------|
 |01|Displaying the Availability|LCD Display ![display-26-lcd-1602-compatible-arduino](https://user-images.githubusercontent.com/96861418/169484397-7840d9ad-5cf8-46cc-bda2-f663372fdc35.jpg)|LED Indicator![finalest final](https://user-images.githubusercontent.com/96861418/169487532-5ff04b36-8c98-4675-80b0-5e027f69bcb0.jpg)|By sound![maxresdefault](https://user-images.githubusercontent.com/96861418/169488814-9a662aba-0f72-4ee7-988b-912b0d3a6c6e.jpg)|
