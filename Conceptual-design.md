@@ -11,7 +11,7 @@
 |7.|if not available(display message , return coin)|
 |8.|Dispense the napkin|
 ## 3.2 Function Tree
-![Screenshot (6)](https://user-images.githubusercontent.com/96861418/169802582-f0191978-e8ea-4f26-bec3-9b1270348c29.png)
+![Screenshot (7)](https://user-images.githubusercontent.com/96861418/170024358-c0381684-abcb-4cd4-aab0-e73c88715eef.png)
 ## 3.3 Establishing Means - Morphological Chart
 |Sl No|Sub functions|Means-1|Means-2|Means-3|
 |-----|-------------|-------|-------|-------|
