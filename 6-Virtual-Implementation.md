@@ -11,6 +11,9 @@
 ## Indication unit (Circuit diagram)
 ![Screenshot (22)](https://user-images.githubusercontent.com/96861418/175824390-6d69ec26-fd76-4a87-a054-794bb4ab4dcb.png)
 
+## Assembled System (Circuit diagram)
+![Screenshot (23)](https://user-images.githubusercontent.com/96861418/175825920-3e7dc259-d5e1-4370-a5bf-ea7400e90076.png)
+
 ## Flow Chart:
 ![WhatsApp Image 2022-06-26 at 7 50 53 PM](https://user-images.githubusercontent.com/96861418/175820174-fa7d7c06-f36a-4f4e-b19c-3a41d67398d7.jpeg)
 
