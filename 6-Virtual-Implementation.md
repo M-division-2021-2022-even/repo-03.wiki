@@ -1,6 +1,19 @@
 ## 3-D Model:
 [assembly.zip](https://github.com/M-division-2021-2022-even/repo-03/files/8989785/assembly.zip)
 
+## Part1:
+![photo1656317560](https://user-images.githubusercontent.com/96861418/175892789-db66c1ff-37be-4c4f-908b-82afae85f98f.jpeg)
+
+## Part2:
+![photo1656317560 (1)](https://user-images.githubusercontent.com/96861418/175892871-45cca06c-f194-4322-b4bc-06bb77ef38f9.jpeg)
+
+## Part3:
+![photo1656317560 (2)](https://user-images.githubusercontent.com/96861418/175892884-3efc5085-397a-455e-8845-da17ec259180.jpeg)
+
+## Assembled 3-D Model:
+![photo1656317210](https://user-images.githubusercontent.com/96861418/175892582-1e3ed02e-0dad-4160-840f-b4985cc30abf.jpeg)
+
+
 ## Sub-System-1: 
 ## Coin handling unit (Circuit diagram)
 ![Screenshot (20)](https://user-images.githubusercontent.com/96861418/175824298-fda05bcb-7f9d-42f4-9f13-f50defce8d78.png)
@@ -40,15 +53,15 @@
 Power sizing and Motor sizing
 F=M*mu
 
-where F : force
+where F: force
 
-M : mass
+M: mass
 
 T = F * D * Factor of safety
 
-where T : torque
+where T: torque
 
-D : perpendicular distance
+D: perpendicular distance
 
 F=0.050.59.8
 
@@ -69,7 +82,7 @@ T(3)=(D)(F)(factor of safety)
 =0.245*12.5*1.5
 
 =4.59 kgcm 
-We need a stepper motor providing us with the torque of 3.6 kgcm and 4.59 kgcm . We chose 28BYJ-48 Stepper Motor.
+We need a stepper motor providing us with the torque of 3.6 kg-cm and 4.59 kg-cm. We chose 28BYJ-48 Stepper Motor.
 
 It requires about 240 mA of current.
 
