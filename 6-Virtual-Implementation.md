@@ -17,3 +17,11 @@
 ## Flow Chart:
 ![WhatsApp Image 2022-06-26 at 7 50 53 PM](https://user-images.githubusercontent.com/96861418/175820174-fa7d7c06-f36a-4f4e-b19c-3a41d67398d7.jpeg)
 
+|SL.no|Parts|Quantity|Price|
+|-----|-----|----|------|
+|01|Stepper motor|2|
+|02|lcd display|1|
+|03|aurdino|1|
+|04|Coin acceptor|1|
+|05|Dial pad|1|
+|06|steel rods|4|
