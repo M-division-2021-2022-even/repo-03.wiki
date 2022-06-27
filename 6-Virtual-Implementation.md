@@ -1,8 +1,6 @@
 ## 3-D Model:
 [assembly.zip](https://github.com/M-division-2021-2022-even/repo-03/files/8989785/assembly.zip)
 
-![photo1656317210](https://user-images.githubusercontent.com/96861418/175891233-63f26dda-369d-49f5-94d0-08e61c159e2b.jpeg)
-
 ## Sub-System-1: 
 ## Coin handling unit (Circuit diagram)
 ![Screenshot (20)](https://user-images.githubusercontent.com/96861418/175824298-fda05bcb-7f9d-42f4-9f13-f50defce8d78.png)
@@ -38,3 +36,45 @@
 |12|Stepper Motor Driver|2|
 |13|10K Ohm Resistor|1|
 
+
+Power sizing and Motor sizing
+F=M*mu
+
+where F : force
+
+M : mass
+
+T = F * D * Factor of safety
+
+where T : torque
+
+D : perpendicular distance
+
+F=0.050.59.8
+
+=0.245 kg
+
+T(1)=(D)(F)(factor of safety)
+
+=0.245*10*1.5
+
+=3.6kgcm
+T(2)=(D)(F)(factor of safety)
+
+=0.245*12.5*1.5
+
+=4.59 kgcm 
+T(3)=(D)(F)(factor of safety)
+
+=0.245*12.5*1.5
+
+=4.59 kgcm 
+We need a stepper motor providing us with the torque of 3.6 kgcm and 4.59 kgcm . We chose 28BYJ-48 Stepper Motor.
+
+It requires about 240 mA of current.
+
+I=(2403)(1.2)(factor of safety)
+
+=864 mA
+
+We require an adaptor of 5V and 1A specification
