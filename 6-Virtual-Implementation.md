@@ -1,14 +1,20 @@
 ## 3-D Model:
 [assembly.zip](https://github.com/M-division-2021-2022-even/repo-03/files/8989785/assembly.zip)
 
-## Part1:
+## Part1: Front door
 ![photo1656317560](https://user-images.githubusercontent.com/96861418/175892789-db66c1ff-37be-4c4f-908b-82afae85f98f.jpeg)
 
-## Part2:
+## Part2: Roller cramp
 ![photo1656317560 (1)](https://user-images.githubusercontent.com/96861418/175892871-45cca06c-f194-4322-b4bc-06bb77ef38f9.jpeg)
 
-## Part3:
+## Part3: Inner body
 ![photo1656317560 (2)](https://user-images.githubusercontent.com/96861418/175892884-3efc5085-397a-455e-8845-da17ec259180.jpeg)
+
+## Part4: Dispensing area
+![photo1656317996](https://user-images.githubusercontent.com/96861418/175893639-de4d3b37-9125-4afe-bff7-ca0d0b4ed393.jpeg)
+
+## Part5:
+![photo1656318055](https://user-images.githubusercontent.com/96861418/175893858-fa6b36d5-2c9e-48a6-a1bf-bc828ac8dffb.jpeg)
 
 ## Assembled 3-D Model:
 ![photo1656317210](https://user-images.githubusercontent.com/96861418/175892582-1e3ed02e-0dad-4160-840f-b4985cc30abf.jpeg)
@@ -50,7 +56,7 @@
 |13|10K Ohm Resistor|1|
 
 
-Power sizing and Motor sizing
+## Power sizing and Motor sizing
 F=M*mu
 
 where F: force
@@ -61,7 +67,7 @@ T = F * D * Factor of safety
 
 where T: torque
 
-D: perpendicular distance
+D: the perpendicular distance
 
 F=0.050.59.8
 
@@ -90,4 +96,4 @@ I=(2403)(1.2)(factor of safety)
 
 =864 mA
 
-We require an adaptor of 5V and 1A specification
+Therefore, we require an adaptor of 5V and 1A specification
