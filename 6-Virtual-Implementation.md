@@ -1,4 +1,6 @@
 ## 3-D Model:
+[assembly.zip](https://github.com/M-division-2021-2022-even/repo-03/files/8989785/assembly.zip)
+
 ## Sub-System-1: 
 ## Coin handling unit (Circuit diagram)
 ![Screenshot (20)](https://user-images.githubusercontent.com/96861418/175824298-fda05bcb-7f9d-42f4-9f13-f50defce8d78.png)
@@ -20,7 +22,7 @@
 ## Bill Of Material
 |SL.no|Parts Name|Quantity|Price|
 |-----|-----|----|------|
-|01|Stepper Motor 5VDC 32-Step 1/16 Gearing|2|600|
+|01|Stepper Motor 12VDC 32-Step 1/16 Gearing|2|600|
 |02|LCD Display 16x2|1|250|
 |03|Aurdino  Mega 2560|1|1200|
 |04|Coin Acceptor|1|850|
