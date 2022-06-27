@@ -1,7 +1,7 @@
 ## 3-D Model:
 [assembly.zip](https://github.com/M-division-2021-2022-even/repo-03/files/8989785/assembly.zip)
 
-## Part1: Front door
+## Part1: Front door(display unit)
 ![photo1656317560](https://user-images.githubusercontent.com/96861418/175892789-db66c1ff-37be-4c4f-908b-82afae85f98f.jpeg)
 
 ## Part2: Roller cramp
@@ -41,7 +41,7 @@
 ## Bill Of Material
 |SL.no|Parts Name|Quantity|Price|
 |-----|-----|----|------|
-|01|Stepper Motor 12VDC 32-Step 1/16 Gearing|2|600|
+|01|NEMA17 4.2 torque Stepper Motor 12VDC|2|600|
 |02|LCD Display 16x2|1|250|
 |03|Aurdino  Mega 2560|1|1200|
 |04|Coin Acceptor|1|850|
@@ -50,10 +50,14 @@
 |07|LED-RGB Addressable, PTH, 5mm Diffused|3|
 |08|MALE -FEMALE jumper wires pack|05|
 |09|Bread Board|2|
-|10|Relay Module|1|
+|10|12V Battery|1|
 |11|220 Ohm Resistor|2|
 |12|Stepper Motor Driver|2|
 |13|10K Ohm Resistor|1|
+|14| IR Sensor|2|
+|15|12V Adaptor|1|
+|16|Relay Module|1|
+|17|10K Potentiometer|1|
 
 
 ## Power sizing and Motor sizing
@@ -87,8 +91,8 @@ T(3)=(D)(F)(factor of safety)
 
 =0.245*12.5*1.5
 
-=4.59 kgcm 
-We need a stepper motor providing us with the torque of 3.6 kg-cm and 4.59 kg-cm. We chose 28BYJ-48 Stepper Motor.
+=4.59 kg-cm 
+### Therefore, we need a stepper motor providing us with the torque of 3.6 kg-cm and 4.59 kg-cm. We chose the NEMA17 4.2 torque Stepper Motor.
 
 It requires about 240 mA of current.
 
@@ -96,4 +100,4 @@ I=(2403)(1.2)(factor of safety)
 
 =864 mA
 
-Therefore, we require an adaptor of 5V and 1A specification
+### Therefore, we require an adaptor of 5V and 1A specification
