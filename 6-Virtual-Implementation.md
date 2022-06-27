@@ -20,9 +20,17 @@
 ## Bill Of Material
 |SL.no|Parts Name|Quantity|Price|
 |-----|-----|----|------|
-|01|Stepper Motor|2|600|
-|02|LCD Display|1|250|
-|03|Aurdino|1|1200|
+|01|Stepper Motor 5VDC 32-Step 1/16 Gearing|2|600|
+|02|LCD Display 16x2|1|250|
+|03|Aurdino  Mega 2560|1|1200|
 |04|Coin Acceptor|1|850|
-|05|Dial Pad|1|100|
+|05|Dial Pad 4x3|1|100|
 |06|Steel Rods|4|100|
+|07|LED-RGB Addressable, PTH, 5mm Diffused|3|
+|08|MALE -FEMALE jumper wires pack|05|
+|09|Bread Board|2|
+|10|Relay Module|1|
+|11|220 Ohm Resistor|2|
+|12|Stepper Motor Driver|2|
+|13|10K Ohm Resistor|1|
+
