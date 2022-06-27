@@ -1,6 +1,8 @@
 ## 3-D Model:
 [assembly.zip](https://github.com/M-division-2021-2022-even/repo-03/files/8989785/assembly.zip)
 
+![photo1656317210](https://user-images.githubusercontent.com/96861418/175891233-63f26dda-369d-49f5-94d0-08e61c159e2b.jpeg)
+
 ## Sub-System-1: 
 ## Coin handling unit (Circuit diagram)
 ![Screenshot (20)](https://user-images.githubusercontent.com/96861418/175824298-fda05bcb-7f9d-42f4-9f13-f50defce8d78.png)
