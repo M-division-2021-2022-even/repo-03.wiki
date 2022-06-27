@@ -17,7 +17,7 @@
 ![photo1656318055](https://user-images.githubusercontent.com/96861418/175893858-fa6b36d5-2c9e-48a6-a1bf-bc828ac8dffb.jpeg)
 
 ## Part6:
-![Screenshot (1)](https://user-images.githubusercontent.com/96861418/175897733-91be820c-f848-48db-8548-ff143aabeff4.png)
+![Screenshot (1)](https://user-images.githubusercontent.com/96861418/175898216-11c6fcda-9e29-4cf5-941d-7a0a9b90a9d5.png)
 
 ## Assembled 3-D Model:
 ![photo1656317210](https://user-images.githubusercontent.com/96861418/175892582-1e3ed02e-0dad-4160-840f-b4985cc30abf.jpeg)
