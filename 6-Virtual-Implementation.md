@@ -19,9 +19,9 @@
 
 |SL.no|Parts Name|Quantity|Price|
 |-----|-----|----|------|
-|01|Stepper motor|2|
-|02|lcd display|1|
-|03|aurdino|1|
-|04|Coin acceptor|1|
-|05|Dial pad|1|
-|06|steel rods|4|
+|01|Stepper motor|2|600|
+|02|lcd display|1|250|
+|03|aurdino|1|1200|
+|04|Coin acceptor|1|850|
+|05|Dial pad|1|100|
+|06|steel rods|4|100|
