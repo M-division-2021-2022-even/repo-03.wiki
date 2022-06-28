@@ -42,24 +42,22 @@
 ![WhatsApp Image 2022-06-26 at 7 50 53 PM](https://user-images.githubusercontent.com/96861418/175820174-fa7d7c06-f36a-4f4e-b19c-3a41d67398d7.jpeg)
 
 ## Bill Of Material
-|SL.no|Parts Name|Quantity|Price|
-|-----|-----|----|------|
-|01|NEMA17 4.2 torque Stepper Motor 12VDC|2|600|
-|02|LCD Display 16x2|1|250|
-|03|Aurdino  Mega 2560|1|1200|
-|04|Coin Acceptor|1|850|
-|05|Dial Pad 4x3|1|100|
-|06|Steel Rods|4|100|
-|07|LED-RGB Addressable, PTH, 5mm Diffused|3|
-|08|MALE -FEMALE jumper wires pack|05|
-|09|Bread Board|2|
-|10|12V Battery|1|
-|11|220 Ohm Resistor|2|
-|12|Stepper Motor Driver|2|
-|13|10K Ohm Resistor|1|
-|14| IR Sensor|2|
-|15|12V Adaptor|1|
-|16|Relay Module|1|
-|17|10K Potentiometer|1|
+|SL.NO|Name of Consumable|Specifications and Details|Quantity|
+|-----|------------------|--------------------------|--------|
+|01|Arduino Board|Mega-2560|1 Unit|
+|02|Bread-Board|420 Points|2 Unit|
+|03|Foam Board|400mmX400mmX10mm|4 Unit|
+|04|Potentiometer|10K ohm|1 Unit|
+|05|LED|5mm Diffused|1 Unit|
+|06|LCD Display|16X2|1 Unit|
+|07|Coin Acceptor|CPU Single Coin & Token Acceptor 638|1 Unit|
+|08|Key Pad|4X3|1 Unit|
+|09|MALE-FEMALE jumper wires pack|-|5 Unit|
+|10|Stepper Motor|NEMA17|2 Unit|
+|11|Stepper Motor Driver|-|2 Unit|
+|12|Resistor|220 ohm|2 Unit|
+|13|Resistor|10K ohm|1 Unit|
+|14|IR Sensor|2 Unit|
+|15|Relay Module|-|1 Unit|
 
 
