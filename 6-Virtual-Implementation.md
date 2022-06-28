@@ -27,13 +27,45 @@
 ## Coin handling unit (Circuit diagram)
 ![Screenshot (20)](https://user-images.githubusercontent.com/96861418/175824298-fda05bcb-7f9d-42f4-9f13-f50defce8d78.png)
 
+## Bill Of Material
+|SL.NO|Name of Consumable|Specifications and Details|Quantity|
+|-----|------------------|--------------------------|--------|
+|01|Arduino Board|Mega-2560|1 Unit|
+|02|Bread-Board|420 Points|2 Unit|
+|03|Resistor|220 ohm|2 Unit|
+|04|Key Pad|4X3|1 Unit|
+|05|Coin Acceptor|CPU Single Coin & Token Acceptor 638|1 Unit|
+|06|Potentiometer|10K ohm|1 Unit|
+|07|LCD Display|16X2|1 Unit|
+
 ## Sub-System-2:
 ## Sanitary napkin dispensing unit (Circuit diagram)
 ![Screenshot (21)](https://user-images.githubusercontent.com/96861418/175824324-cec53cdc-4342-4ae3-980d-8c02d4294e1c.png)
 
+## Bill Of Material
+|SL.NO|Name of Consumable|Specifications and Details|Quantity|
+|-----|------------------|--------------------------|--------|
+|01|Arduino Board|Mega-2560|1 Unit|
+|02|Bread-Board|420 Points|2 Unit|
+|03|Relay Module|-|1 Unit|
+|04|Stepper Motor|NEMA17|2 Unit|
+|05|Stepper Motor Driver|-|2 Unit|
+
+
 ## Sub-System-3:
 ## Indication unit (Circuit diagram)
 ![Screenshot (22)](https://user-images.githubusercontent.com/96861418/175824390-6d69ec26-fd76-4a87-a054-794bb4ab4dcb.png)
+
+## Bill Of Material
+|SL.NO|Name of Consumable|Specifications and Details|Quantity|
+|-----|------------------|--------------------------|--------|
+|01|Arduino Board|Mega-2560|1 Unit|
+|02|Bread-Board|420 Points|2 Unit|
+|03|LED|5mm Diffused|1 Unit|
+|04|Resistor|220 ohm|2 Unit|
+|05|Resistor|10K ohm|1 Unit|
+|06|IR Sensor|2 Unit|
+
 
 ## Assembled System (Circuit diagram)
 ![Screenshot (23)](https://user-images.githubusercontent.com/96861418/175825920-3e7dc259-d5e1-4370-a5bf-ea7400e90076.png)
