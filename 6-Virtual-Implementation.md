@@ -27,6 +27,9 @@
 ## Coin handling unit (Circuit diagram)
 ![Screenshot (20)](https://user-images.githubusercontent.com/96861418/175824298-fda05bcb-7f9d-42f4-9f13-f50defce8d78.png)
 
+## Flow Chart:
+![Screenshot (29)](https://user-images.githubusercontent.com/96861418/176258479-9f997e5c-86aa-4eed-8592-0b53cef7bb28.png)
+
 ## Bill Of Material
 |SL.NO|Name of Consumable|Specifications and Details|Quantity|
 |-----|------------------|--------------------------|--------|
@@ -41,6 +44,9 @@
 ## Sub-System-2:
 ## Sanitary napkin dispensing unit (Circuit diagram)
 ![Screenshot (21)](https://user-images.githubusercontent.com/96861418/175824324-cec53cdc-4342-4ae3-980d-8c02d4294e1c.png)
+
+## Flow Chart:
+![Screenshot (30)](https://user-images.githubusercontent.com/96861418/176259055-58ebfabf-6ceb-4955-8a70-a92bbf26b38e.png)
 
 ## Bill Of Material
 |SL.NO|Name of Consumable|Specifications and Details|Quantity|
@@ -71,7 +77,7 @@
 ![Screenshot (23)](https://user-images.githubusercontent.com/96861418/175825920-3e7dc259-d5e1-4370-a5bf-ea7400e90076.png)
 
 ## Flow Chart:
-![WhatsApp Image 2022-06-26 at 7 50 53 PM](https://user-images.githubusercontent.com/96861418/175820174-fa7d7c06-f36a-4f4e-b19c-3a41d67398d7.jpeg)
+![Screenshot (26)](https://user-images.githubusercontent.com/96861418/176256316-6db8eda9-43c6-4154-b142-ecd4e2e140e1.png)
 
 ## Bill Of Material
 |SL.NO|Name of Consumable|Specifications and Details|Quantity|
