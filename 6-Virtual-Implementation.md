@@ -51,7 +51,7 @@
 |01|Arduino Board|Mega-2560|1 Unit|
 |02|Bread-Board|420 Points|2 Unit|
 |03|Relay Module|-|1 Unit|
-|04|Stepper Motor|MEDICA Bipolar |2 Unit|
+|04|Stepper Motor|NEMA17|2 Unit|
 |05|Stepper Motor Driver|-|2 Unit|
 
 
@@ -88,7 +88,7 @@
 |07|Coin Acceptor|CPU Single Coin & Token Acceptor 638|1 Unit|
 |08|Key Pad|4X3|1 Unit|
 |09|MALE-FEMALE jumper wires pack|-|5 Unit|
-|10|Stepper Motor|MEDICA Bipolar |2 Unit|
+|10|Stepper Motor|NEMA17|2 Unit|
 |11|Stepper Motor Driver|-|2 Unit|
 |12|Resistor|220 ohm|2 Unit|
 |13|Resistor|10K ohm|1 Unit|
