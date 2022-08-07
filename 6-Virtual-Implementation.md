@@ -22,7 +22,7 @@
 
 ## Sub-System-1: 
 ## Coin handling unit (Circuit diagram)
-![Screenshot (20)](https://user-images.githubusercontent.com/96861418/175824298-fda05bcb-7f9d-42f4-9f13-f50defce8d78.png)
+![2022-08-08](https://user-images.githubusercontent.com/96861418/183308938-29b12080-00df-4483-b57f-ab5132e71bfb.png)
 
 ## Flow Chart:
 ![Screenshot (29)](https://user-images.githubusercontent.com/96861418/176258479-9f997e5c-86aa-4eed-8592-0b53cef7bb28.png)
@@ -31,16 +31,15 @@
 |SL.NO|Name of Consumable|Specifications and Details|Quantity|
 |-----|------------------|--------------------------|--------|
 |01|Arduino Board|Mega-2560|1 Unit|
-|02|Bread-Board|420 Points|2 Unit|
+|02|Bread-Board|420 Points|1 Unit|
 |03|Resistor|220 ohm|2 Unit|
-|04|Key Pad|4X3|1 Unit|
-|05|Coin Acceptor|CPU Single Coin & Token Acceptor 638|1 Unit|
-|06|Potentiometer|10K ohm|1 Unit|
-|07|LCD Display|16X2|1 Unit|
+|04|IR Sensor|Obstacle detecter|3 Unit|
+|05|Potentiometer|10K ohm|1 Unit|
+|06|LCD Display|16X2|1 Unit|
 
 ## Sub-System-2:
 ## Sanitary napkin dispensing unit (Circuit diagram)
-![Screenshot (21)](https://user-images.githubusercontent.com/96861418/175824324-cec53cdc-4342-4ae3-980d-8c02d4294e1c.png)
+![2022-08-08 (2)](https://user-images.githubusercontent.com/96861418/183308994-e501277e-55a6-4469-b1f0-54e44a008fa0.png)
 
 ## Flow Chart:
 ![Screenshot (30)](https://user-images.githubusercontent.com/96861418/176259055-58ebfabf-6ceb-4955-8a70-a92bbf26b38e.png)
@@ -50,9 +49,8 @@
 |-----|------------------|--------------------------|--------|
 |01|Arduino Board|Mega-2560|1 Unit|
 |02|Bread-Board|420 Points|2 Unit|
-|03|Relay Module|-|1 Unit|
-|04|Stepper Motor|NEMA17|2 Unit|
-|05|Stepper Motor Driver|-|2 Unit|
+|03|Stepper Motor|NEMA17|2 Unit|
+|04|Stepper Motor Driver|L298N Dual H Bridge|2 Unit|
 
 
 ## Sub-System-3:
@@ -67,11 +65,10 @@
 |03|LED|5mm Diffused|1 Unit|
 |04|Resistor|220 ohm|2 Unit|
 |05|Resistor|10K ohm|1 Unit|
-|06|IR Sensor|2 Unit|
 
 
 ## Assembled System (Circuit diagram)
-![Screenshot (23)](https://user-images.githubusercontent.com/96861418/175825920-3e7dc259-d5e1-4370-a5bf-ea7400e90076.png)
+![2022-08-08 (3)](https://user-images.githubusercontent.com/96861418/183309182-76703c6f-3f87-427f-af69-12884c39dc68.png)
 
 ## Flow Chart:
 ![Screenshot (26)](https://user-images.githubusercontent.com/96861418/176256316-6db8eda9-43c6-4154-b142-ecd4e2e140e1.png)
@@ -85,15 +82,13 @@
 |04|Potentiometer|10K ohm|1 Unit|
 |05|LED|5mm Diffused|1 Unit|
 |06|LCD Display|16X2|1 Unit|
-|07|Coin Acceptor|CPU Single Coin & Token Acceptor 638|1 Unit|
-|08|Key Pad|4X3|1 Unit|
-|09|MALE-FEMALE jumper wires pack|-|5 Unit|
-|10|Stepper Motor|NEMA17|2 Unit|
-|11|Stepper Motor Driver|-|2 Unit|
-|12|Resistor|220 ohm|2 Unit|
-|13|Resistor|10K ohm|1 Unit|
-|14|IR Sensor|2 Unit|
-|15|Relay Module|-|1 Unit|
+|07|MALE-FEMALE jumper wires pack|-|5 Unit|
+|08|Stepper Motor|NEMA17|2 Unit|
+|09|Stepper Motor Driver|L298N Dual H Bridge|2 Unit|
+|10|Resistor|220 ohm|2 Unit|
+|11|Resistor|10K ohm|1 Unit|
+|12|IR Sensor|Obstacle detector|3 Unit|
+
 
 
 
